@@ -2,3 +2,4 @@ filter authors
 filter by text
 toggle remote refs
 follow path history
+clear active filters
