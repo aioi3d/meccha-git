@@ -1,1 +1,2 @@
 add history index
+record short hashes
