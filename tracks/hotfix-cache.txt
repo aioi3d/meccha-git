@@ -1,1 +1,2 @@
 clear obsolete cache
+check cache refresh
