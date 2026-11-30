@@ -1,2 +1,3 @@
 prepare compatibility tables
 introduce compatibility toggle
+wire compatibility toggle
