@@ -1,3 +1,4 @@
 create shared ledger
 record UTF-8 paths
 reserve integration slots
+include index fixtures
