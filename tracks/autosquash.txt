@@ -1,1 +1,2 @@
 add graph labels
+format graph labels
