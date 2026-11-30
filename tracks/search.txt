@@ -3,3 +3,4 @@ scan forward
 scan backwards
 wrap at boundaries
 support exact matching
+record match ranges
