@@ -1,1 +1,2 @@
 add module entry
+record module options
