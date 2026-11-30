@@ -3,3 +3,4 @@ add multiline editing
 group undo operations
 record word boundaries
 remember cursor position
+verify undo ordering
