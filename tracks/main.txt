@@ -4,3 +4,4 @@ reserve integration slots
 include index fixtures
 advance integration base
 record release baseline
+refresh shared settings
