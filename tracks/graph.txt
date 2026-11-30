@@ -3,3 +3,4 @@ assign branch lanes
 draw continuation edges
 label tips
 draw shared ancestors
+connect selected commit
