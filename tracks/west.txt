@@ -1,2 +1,3 @@
 create west queue
 flush west queue
+trace west tasks
