@@ -5,3 +5,5 @@ include index fixtures
 advance integration base
 record release baseline
 refresh shared settings
+add provisional trace message
+include trace context
