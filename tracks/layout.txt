@@ -1,1 +1,2 @@
 allocate columns
+reuse empty columns
