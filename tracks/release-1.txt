@@ -1,0 +1,5 @@
+fork the 1.x maintenance line
+prepare beta notes
+set default preferences
+verify update path
+prepare release notes
