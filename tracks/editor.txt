@@ -4,3 +4,4 @@ group undo operations
 record word boundaries
 remember cursor position
 verify undo ordering
+preserve original encoding
