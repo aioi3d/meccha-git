@@ -2,3 +2,4 @@ walk parents
 assign branch lanes
 draw continuation edges
 label tips
+draw shared ancestors
