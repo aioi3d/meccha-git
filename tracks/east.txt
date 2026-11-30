@@ -1,0 +1,4 @@
+create east queue
+flush east queue
+trace east tasks
+retry east work
