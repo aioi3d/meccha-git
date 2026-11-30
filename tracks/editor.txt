@@ -5,3 +5,4 @@ record word boundaries
 remember cursor position
 verify undo ordering
 preserve original encoding
+render unknown characters
