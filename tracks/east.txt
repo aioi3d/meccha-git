@@ -1,1 +1,2 @@
 create east queue
+flush east queue
