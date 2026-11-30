@@ -1,2 +1,3 @@
 add history index
 record short hashes
+parse author dates
