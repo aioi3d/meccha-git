@@ -9,3 +9,4 @@ add provisional trace message
 include trace context
 record first maintenance window
 record follow-up maintenance
+verify patch ordering
