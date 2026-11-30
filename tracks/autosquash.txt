@@ -1,2 +1,3 @@
 add graph labels
 format graph labels
+truncate long branch names
