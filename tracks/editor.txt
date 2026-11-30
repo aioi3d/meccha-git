@@ -2,3 +2,4 @@ add cursor movement
 add multiline editing
 group undo operations
 record word boundaries
+remember cursor position
