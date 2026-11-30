@@ -1,0 +1,5 @@
+add tooltip model
+format tooltip author
+format tooltip timestamp
+align tooltip anchor
+verify tooltip content
