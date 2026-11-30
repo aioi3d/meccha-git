@@ -1,2 +1,3 @@
 allocate columns
 reuse empty columns
+track long edges
