@@ -1,1 +1,3 @@
 baseline
+staged part
+unstaged part
