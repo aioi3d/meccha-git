@@ -1,1 +1,2 @@
 add cursor movement
+add multiline editing
