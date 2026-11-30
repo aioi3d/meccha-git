@@ -1,0 +1,5 @@
+allocate columns
+reuse empty columns
+track long edges
+reserve selected lane
+compact adjacent columns
