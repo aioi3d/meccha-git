@@ -3,3 +3,4 @@ record UTF-8 paths
 reserve integration slots
 include index fixtures
 advance integration base
+record release baseline
