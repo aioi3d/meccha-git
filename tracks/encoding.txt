@@ -1,1 +1,2 @@
 recognize BOM
+decode UTF-8
