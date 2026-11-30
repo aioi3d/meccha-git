@@ -1,2 +1,3 @@
 add module entry
 record module options
+verify module output
