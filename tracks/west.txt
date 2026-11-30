@@ -3,3 +3,4 @@ flush west queue
 trace west tasks
 retry west work
 resume west dispatch
+measure west latency
