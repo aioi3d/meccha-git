@@ -2,3 +2,4 @@ add history index
 record short hashes
 parse author dates
 sort history rows
+preserve cursor between pages
