@@ -1,1 +1,2 @@
 prepare compatibility tables
+introduce compatibility toggle
