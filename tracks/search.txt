@@ -1,3 +1,4 @@
 index tokens
 scan forward
 scan backwards
+wrap at boundaries
