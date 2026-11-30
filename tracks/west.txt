@@ -1,1 +1,2 @@
 create west queue
+flush west queue
