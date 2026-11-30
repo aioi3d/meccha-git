@@ -2,3 +2,4 @@ create west queue
 flush west queue
 trace west tasks
 retry west work
+resume west dispatch
