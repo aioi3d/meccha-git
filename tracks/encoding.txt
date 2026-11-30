@@ -3,3 +3,4 @@ decode UTF-8
 decode UTF-16
 track newline styles
 handle invalid byte sequences
+save without BOM
