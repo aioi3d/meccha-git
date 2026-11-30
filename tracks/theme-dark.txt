@@ -1,0 +1,2 @@
+add dark palette
+adjust dark contrast
